@@ -23,8 +23,6 @@ for (path in system_cmdstan_path){
   }
 }
 
-# !! Note: Run data merging script beforehand !!
-
 # Prep the data for brms --------------------------------------------------
 
 brm_data <- na.omit(IST_data_exAC)

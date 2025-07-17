@@ -75,3 +75,10 @@ confint(m.KSS, method = "Wald")
 # Check residuals
 sim_output <- simulateResiduals(m.KSS, plot = F); plotQQunif(sim_output); plotResiduals(sim_output)
 
+
+
+# Get descriptive statistics
+KSS.dt[condition == "WR"]$KSS %>% mean()
+KSS.dt[condition == "WR"]$KSS %>% sd()
+KSS.dt[condition == "SR"]$KSS %>% mean()
+KSS.dt[condition == "SR"]$KSS %>% sd()

@@ -176,11 +176,11 @@ IST_data[is.na(coherence), coherence := 0]
 
 # Attention check ---------------------------------------------------------
 
-nrow(IST_data[attCheck==1 & abnormResp == 1])
+IST_data_AC <- IST_data[attCheck == 1] 
+IST_data_AC[,abnormResp := ifelse(offer == 0 & ptSampled == 0, 1 , ifelse((nGoldStart >= 8 | nRockStart >= 8) & ptSampled == 1, 1, 0 ))]
 
-
-## Drop attention check trials for further analyses
-IST_data_exAC <- IST_data[attCheck == 0]
+## Check for no. abnorm responses > 3
+IST_data_AC[, sum(abnormResp), by = .(PtID , condition)]
 
 
 # Demographic descriptives ------------------------------------------------

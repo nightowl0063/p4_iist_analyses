@@ -3,6 +3,7 @@
 require(ggplot2)   
 require(ggeffects)
 require(extrafont)
+require(data.table)
 
 # font_import() # Only run if installed new fonts (TTF files)
 # fonttable()   # See all available fonts
@@ -30,7 +31,7 @@ m1.emmeans.plot <- ggplot(m1.emmeans.dt, aes(x = session, y = response, fill = c
   ) +
   scale_x_discrete(labels = c("First", "Second")) + 
   scale_y_continuous(limits = c(0, 1), breaks = seq(0, 1, .1)) +
-  scale_fill_manual(values = c("WR" = "#18848C", "SR" = "#D42421"),
+  scale_fill_manual(values = c("WR" = "#A2AEBB", "SR" = "#D42421"),
                     labels = c("WR", "SR")) +
   # ggpubr::theme_pubr() +
   # cowplot::theme_cowplot()+
@@ -70,7 +71,7 @@ m3.coh.plot <- ggplot(m3.coh.emmeans.dt, aes(x = session, y = rate, fill = condi
     y = "Predicted Number of Violations",
     fill = "Condition"
   ) +
-  scale_fill_manual(values = c("WR" = "#18848C", "SR" = "#D42421"), labels = c("WR", "SR"))+
+  scale_fill_manual(values = c("WR" = "#A2AEBB", "SR" = "#D42421"), labels = c("WR", "SR"))+
   # scale_fill_brewer(palette = "Dark2") +
   scale_x_discrete(labels = c("First", "Second")) +
   scale_y_continuous(limits = c(0, 2), breaks = seq(0, 2, .1)) +
