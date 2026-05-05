@@ -1,4 +1,4 @@
-# "Tired & Uninformed: Sleep restriction effects on the seeking of instrumental information"
+# Sleep Restriction Reduces and Disrupts Seeking of Instrumental Information
 
 ## Data & Scripts:
 
