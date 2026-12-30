@@ -15,8 +15,7 @@ require(ggpubr)
 require(extrafont)
 
 ## Set cmdstan path according to machine used
-system_cmdstan_path <- c("C:/Users/aarka/Documents/.cmdstan/cmdstan-2.32.0", 
-                         "C:/Users/jeryl/.cmdstan/cmdstan-2.36.0")
+## system_cmdstan_path ## Set your path to this object
 for (path in system_cmdstan_path){
   if (file.exists(path)){
     set_cmdstan_path(path)
